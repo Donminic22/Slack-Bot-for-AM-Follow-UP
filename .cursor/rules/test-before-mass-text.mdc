@@ -1,0 +1,17 @@
+---
+description: Send a test and wait for a yes before any mass text, Slack DM, or email blast
+alwaysApply: true
+---
+
+# Test before mass texting
+
+A mass send is the same message going to more than one person. Slack DMs, channel posts, SMS, and email all count.
+
+Before any mass send:
+
+1. Do not message the list.
+2. Send the exact message to Donminic Lewis only (Slack U091WE174MA, donminic@redo.com) and say it is a test. Include who would get the real send and how many people.
+3. Stop and wait for an explicit yes in the thread. A missing reply is not approval.
+4. Send to the list only after that yes, using the exact copy he approved.
+
+If he says it was only a test, or says stop, do not send the list and do not schedule a follow-up send.
